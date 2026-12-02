@@ -1,3 +1,10 @@
+<div align="center">
+  <a href="https://youtu.be/4rDzbP5-gyw">
+    <img src="https://img.youtube.com/vi/4rDzbP5-gyw/0.jpg" alt="Unlimited SVG: Baidu’s 0.5B Active Local AI Turns Any Image Into Editable SVG Code!">
+  </a>
+  <h3>📺 <a href="https://youtu.be/4rDzbP5-gyw">Watch the full tutorial on YouTube</a></h3>
+</div>
+
 # Baidu Unlimited-SVG — Local Image-to-Vector Pipeline
 
 ![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)
