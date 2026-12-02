@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <style>
+    .layer-part { cursor: pointer; transition: filter 0.2s ease, transform 0.2s ease; transform-origin: center; }
+    .layer-part:hover { filter: drop-shadow(0 0 18px rgba(255, 157, 0, 0.55)); }
+  </style>
+
+  <g id="head-base" class="layer-part">
+    <title>Layer: head-base</title>
+    <circle cx="512" cy="488" r="326" fill="#FFD21E" stroke="#FF9D00" stroke-width="34"/>
+  </g>
+
+  <g id="facial-features" class="layer-part">
+    <title>Layer: facial-features</title>
+    <!-- Happy curved eyes -->
+    <path d="M352 400C352 356 416 356 416 400C402 384 366 384 352 400Z" fill="#2A303C"/>
+    <circle cx="384" cy="382" r="32" fill="#2A303C"/>
+    <circle cx="384" cy="412" r="22" fill="#FFD21E"/>
+    <path d="M572 400C572 356 636 356 636 400C622 384 586 384 572 400Z" fill="#2A303C"/>
+    <circle cx="628" cy="382" r="32" fill="#2A303C"/>
+    <circle cx="628" cy="412" r="22" fill="#FFD21E"/>
+    <!-- Cheek blushes -->
+    <circle cx="304" cy="422" r="28" fill="#FF9D00" fill-opacity="0.72"/>
+    <circle cx="716" cy="422" r="28" fill="#FF9D00" fill-opacity="0.72"/>
+    <!-- Smiling mouth & tongue -->
+    <path d="M394 492C440 520 584 520 630 492C630 578 580 626 512 626C444 626 394 578 394 492Z" fill="#2A303C"/>
+    <path d="M446 588C464 552 496 552 512 574C528 552 560 552 578 588C558 614 536 624 512 624C488 624 466 614 446 588Z" fill="#FF3B5C"/>
+  </g>
+
+  <g id="hands-left" class="layer-part">
+    <title>Layer: hands-left (occlusion-aware)</title>
+    <path d="M168 628C152 590 198 564 232 598L252 620C234 570 282 542 316 582L338 614C324 562 374 542 404 588L452 688C476 742 442 818 378 836C310 854 218 814 182 742C158 696 156 660 168 628Z" fill="#FFD21E" stroke="#FF9D00" stroke-width="30" stroke-linejoin="round"/>
+  </g>
+
+  <g id="hands-right" class="layer-part">
+    <title>Layer: hands-right (occlusion-aware)</title>
+    <path d="M856 628C872 590 826 564 792 598L772 620C790 570 742 542 708 582L686 614C700 562 650 542 620 588L572 688C548 742 582 818 646 836C714 854 806 814 842 742C866 696 868 660 856 628Z" fill="#FFD21E" stroke="#FF9D00" stroke-width="30" stroke-linejoin="round"/>
+  </g>
+</svg>
